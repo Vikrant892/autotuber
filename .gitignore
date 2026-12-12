@@ -1,0 +1,20 @@
+# Local environment files and credentials
+*.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+client_secrets.json
+youtube_token.json
+/data/jobs.db*
+
+# Python caches and local environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
